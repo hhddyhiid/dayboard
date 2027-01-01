@@ -1,0 +1,13 @@
+{
+  "name": "northlight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small personal status page.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
